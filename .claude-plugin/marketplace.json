@@ -1,0 +1,20 @@
+{
+  "name": "knowledge-work-plugins",
+  "owner": {
+    "name": "Local"
+  },
+  "plugins": [
+    {
+      "name": "marketing",
+      "description": "Marketing skills for audience research, content calendars, copywriting, competitor analysis, channel strategy, and conversion review.",
+      "source": "./plugins/marketing",
+      "category": "productivity"
+    },
+    {
+      "name": "brand-voice",
+      "description": "Brand voice skills for auditing existing content, creating voice guides, and rewriting content in a consistent style.",
+      "source": "./plugins/brand-voice",
+      "category": "productivity"
+    }
+  ]
+}
